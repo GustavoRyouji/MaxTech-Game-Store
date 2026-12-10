@@ -10,12 +10,13 @@ O projeto busca colocar em prática conceitos de desenvolvimento front-end, orga
 
 ## Demonstração
 
-## Demonstração
-
+### Página Inicial
 ![Página inicial da MaxTech](assets/home.png)
 
+### Página do Produto
 ![Página de produto](assets/produto.png)
 
+### Carrinho de Compras
 ![Carrinho de compras](assets/carrinho.png)
 
 ## Funcionalidades
