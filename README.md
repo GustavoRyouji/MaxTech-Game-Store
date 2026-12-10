@@ -64,7 +64,7 @@ MaxTech/
 │
 ├── assets/
 │   ├── home.png
-│  ├── produto.png
+│   ├── produto.png
 │   └── carrinho.png
 │
 ├── css/
