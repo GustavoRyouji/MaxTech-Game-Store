@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaxTech - Carrinho</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+<link
+  href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet"/>
+  <link href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css" rel="stylesheet">
+</head>
+
+<body>
+<!-- CABEÇALHO: igual em todas as páginas -->
+<header>
+  <a href="index.html"><img src="assets/logo.png" alt="MaxTech" class="logo"></a>
+    <input type="text" placeholder="pesquisar" class="busca">
+  <nav>
+    <a href="login.html" class="conta"><i class="bx bx-user-circle"></i></a>
+    <a href="favoritos.html"><i class="bx bx-heart"></i></a>
+    <a href="carrinho.html" class="icone-carrinho"><i class="bx bx-cart-alt-2"></i>
+      <span id="quantidade-carrinho">0</span>
+    </a>
+  </nav>
+</header>
+<main>
+  <h1>Meu Carrinho</h1>
+
+    <div id="lista-carrinho">
+        <!-- Produtos gerados pelo JavaScript -->
+    </div>
+
+    <div class="resumo-carrinho">
+        <h2>Total: <span id="total-carrinho">R$ 0,00</span></h2>
+    </div>
+
+    <div class="acoes">
+        <button class="botao" id="abrir-pagamento" type="button">Continuar com a compra</button>
+    </div>
+</main>
+
+<div class="modal-pagamento" id="modal-pagamento">
+    <div class="conteudo-modal">
+        <button type="button" class="fechar-modal" id="fechar-modal">
+            ×
+        </button>
+        <h2>Finalizar Compra</h2>
+        <div class="layout-pagamento">
+            <!-- Coluna da esquerda -->
+            <div class="coluna-produtos">
+                <h3>Seus produtos</h3>
+                <div id="resumo-pedido">
+                    <!-- Produtos adicionados pelo JavaScript -->
+                </div>
+            </div>
+            <!-- Coluna da direita -->
+            <div class="coluna-informacoes">
+                <div class="total-pedido">
+                    <h3>Total:</h3>
+                    <p id="total-pagamento">R$ 0,00</p>
+                </div>
+                <h3>Forma de pagamento</h3>
+                <div id="etapa-escolha">
+                    <div class="formas-pagamento">
+                        <label>
+                            <input type="radio" name="pagamento" value="pix">
+                            Pix
+                    </label>
+                    <label>
+                        <input type="radio" name="pagamento" value="cartao">
+                        Cartão de Crédito
+                    </label>
+                    <label>
+                        <input type="radio" name="pagamento" value="boleto">
+                        Boleto
+                    </label>
+                </div>
+                <div id="mensagem-pagamento"></div>
+                <button class="botao" id="continuar-pagamento">
+                    Continuar
+                </button>
+            </div>
+            <div id="campos-pagamento"></div>
+            </div>
+        </div>
+    </div>
+</div>x
+<!-- RODAPÉ: igual em todas as páginas -->
+<footer>
+  <img src="assets/logo.png" alt="MaxTech" class="logo-rodape">
+  <div class="politicas">
+    <b>Políticas</b>
+    <p><a href="privacidade.html">Política de Privacidade</a></p>
+    <p><a href="termos.html">Termos de Uso</a></p>
+    <p><a href="trocas-devolucoes.html">Trocas e Devoluções</a></p>
+    <p><a href="entrega-frete.html">Entrega e frete</a></p>
+    <p><a href="sobre.html">Sobre nós</a></p>
+  </div>
+  <div class="redes">
+    <h3>Nos Siga!</h3>
+      <p><a href="https://www.instagram.com/gustavo_ry_af/">Instagram</a> | <a href="https://github.com/GustavoRyouji">GitHub</a></p>
+      <h3>Fale Conosco:</h3>
+      <p><a href="mailto:gustavinhoryouji.jp@gmail.com">E-mail</a> | <a href="https://wa.me/5511914253275">WhatsApp</a></p>
+  </div>
+</footer>
+<script src="JavaScript/produto.js" defer></script>
+<script src="JavaScript/Scripts.js" defer></script>
+<script src="JavaScript/busca.js" defer></script>
+</body>
+</html>

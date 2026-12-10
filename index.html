@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaxTech - Início</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet" />
+  <link href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css" rel="stylesheet">
+  <script src="JavaScript/produto.js" defer></script>
+  <script src="JavaScript/Scripts.js" defer></script>
+</head>
+
+
+                                                            
+<body>
+  <!-- CABEÇALHO: igual em todas as páginas -->
+  <header>
+    <a href="index.html"><img src="assets/logo.png" alt="MaxTech" class="logo"></a>
+    <input type="text" placeholder="pesquisar" class="busca">
+    <nav>
+      <a href="login.html" class="conta"><i class="bx bx-user-circle"></i></a>
+      <a href="favoritos.html"><i class="bx bx-heart"></i></a>
+      <a href="carrinho.html" class="icone-carrinho"><i class="bx bx-cart-alt-2"></i>
+      <span id="quantidade-carrinho">0</span>
+    </a>
+    </nav>
+  </header>
+  <main>
+    <!-- Banner (carrossel): aqui é só um quadro cinza com as setas -->
+    <div class="carrossel-container">
+      <!--Área das imagens-->
+      <div class="carrossel-slides">
+        <img
+          src="assets/ofertas/Bloodborne.jpg"
+          alt="Foto 1" class="slide ativo">
+        <img
+          src="assets/ofertas/elden ring.png"
+          alt="Foto 2" class="slide">
+        <img
+          src="assets/ofertas/re4r.png"
+          alt="Foto 3" class="slide">
+      </div>
+
+      <!--setas de navegação-->
+      <button class="seta anterior" id="btnAnterior">&#10094;</button>
+      <button class="seta proximo" id="btnProximo">&#10095;</button>
+
+      <!-- Bolinhas Indicadoras -->
+      <div class="indicadores">
+        <span class="bolinha ativa" data-index="0"></span>
+        <span class="bolinha" data-index="1"></span>
+        <span class="bolinha" data-index="2"></span>
+      </div>
+    </div>
+
+
+    <!-- Plataformas -->
+    <div class="plataformas-container">
+      <div class="bloco-plataforma" data-plataforma="PS4">PS4</div>
+      <div class="bloco-plataforma" data-plataforma="PS5">PS5</div>
+      <div class="bloco-plataforma" data-plataforma="XBOX">XBOX</div>
+      <div class="bloco-plataforma" data-plataforma="Switch">Switch</div>
+      <div class="bloco-plataforma" data-plataforma="Switch 2">Switch 2</div>
+    </div>
+
+
+    <!-- Filtros (lado esquerdo) + produtos (lado direito) lado a lado com display:flex -->
+    <div class="vitrine">
+      <form class="filtros">
+        <h2>Filtros</h2>
+        
+        <h3>Preço</h3>
+        <input type="number" class="preco-minimo" placeholder="Mínimo"> - <input type="number" class="preco-maximo" placeholder="Máximo">
+
+        <h3>Descontos</h3>
+        <label><input type="checkbox" class="filtro-desconto"> Com Desconto</label><br>
+
+        <h3>Ano de Lançamento</h3>
+        <input type="number" class="ano-minimo" placeholder="Mínimo"> - <input type="number" class="ano-maximo" placeholder="Máximo">
+
+        <h3>Game Of The Year</h3>
+        <label>
+            <input type="checkbox" class="filtro-goty" value="premiados">Premiados</label><br>
+        <label>
+            <input type="checkbox" class="filtro-goty" value="nao-premiados">Não Premiados</label><br>
+
+        <h3>Gênero</h3>
+        <label><input type="checkbox" class="filtro-genero" value="Aventura"> Aventura</label><br>
+        <label><input type="checkbox" class="filtro-genero" value="Terror"> Terror</label><br>
+        <label><input type="checkbox" class="filtro-genero" value="Soulslike"> Soulslike</label><br>
+        <label><input type="checkbox" class="filtro-genero" value="Fantasia"> Fantasia</label><br>
+        <label><input type="checkbox" class="filtro-genero" value="Anime"> Anime</label><br>
+        <label><input type="checkbox" class="filtro-genero" value="Ação"> Ação</label><br>
+        <label><input type="checkbox" class="filtro-genero" value="RPG"> RPG</label><br>
+        <label><input type="checkbox" class="filtro-genero" value="Luta"> Luta</label><br>
+        <label><input type="checkbox" class="filtro-genero" value="Survival Horror"> Survival Horror</label><br>
+        <label><input type="checkbox" class="filtro-genero" value="Casual"> Casual</label><br>
+        <label><input type="checkbox" class="filtro-genero" value="Mundo Aberto"> Mundo Aberto</label><br>
+        <button type="button" id="btnLimparFiltros">Limpar Filtros</button>
+      </form>
+      <div class="lista">
+        <div class="card">
+          <div class="capa"><img src="assets/007-first-light.png" alt="007 First Light" width="350"></div>
+          <p>007 First Light</p>
+          <span class="desconto">-35%</span>
+          <p class="precoAntigo">R$ 299,90</p>
+          <p class="precoPromocional">R$ 195,00</p>
+            <a href="produto.html?id=1">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/Bloodborne-Playstation-Hits-PS4-M-dia-F-sica_1788287627.png" alt="Bloodborne"></div>
+          <p>Bloodborne</p>
+          <span class="desconto">-50%</span>
+          <p class="precoAntigo">R$ 114,90</p>
+          <p class="precoPromocional">R$ 57,45</p>
+          <a href="produto.html?id=2">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/Sekiro.png" alt="Sekiro"></div>
+          <p>Sekiro: Shadows Die Twice</p>
+          <p>R$ 339,90</p><a href="produto.html?id=3">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/resident-evil-4-remake.png" alt="RE4R"></div>
+          <p>Resident Evil 4 (Remake)</p>
+          <span class="desconto">-75%</span>
+          <p class="precoAntigo">R$ 199,50</p>
+          <p class="precoPromocional">R$ 49,87</p>
+          <a href="produto.html?id=4">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/dragon-ball-kakarot.png" alt="DBZkakarot"></div>
+          <p>Dragon Ball Z: Kakarot</p>
+          <p>R$ 607,90</p><a href="produto.html?id=5">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/zelda-breath-of-the-wind.png" alt="zelda-breath-of-the-wind"></div>
+          <p>The Legend of Zelda: Breath of the Wild (Switch 2 Edition)</p>
+          <p>R$ 395,90</p><a href="produto.html?id=6">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/elden-ring.png" alt="elden-ring" class="foto-ajustada"></div>
+          <p>Elden Ring</p>
+          <span class="desconto">-35%</span>
+          <p class="precoAntigo">R$ 299,90</p>
+          <p class="precoPromocional">R$ 194,94</p>
+          <a href="produto.html?id=7">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/persona5.png" alt="persona5"></div>
+          <p>Persona 5</p>
+          <p>R$ 99,50</p><a href="produto.html?id=8">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/persona-3-reload.png" alt="persona-3-reload"></div>
+          <p>Persona 3 Reload (Switch 2 Edition)</p>
+          <p>R$ 299,20</p><a href="produto.html?id=9">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/gtaVI.png" alt="gtaVI" class="foto-ajustada"></div>
+          <p>Grand Theft Auto VI</p>
+          <p>R$ 449,90</p><a href="produto.html?id=10">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/GoWRagnarok.png" alt="GoWRagnarok" class="foto-ajustada"></div>
+          <p>God of War Ragnarök</p>
+          <span class="desconto">-60%</span>
+          <p class="precoAntigo">R$ 299,90</p>
+          <p class="precoPromocional">R$ 119,96</p>
+          <a href="produto.html?id=11">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/resident-evil-requiem.png" alt="resident-evil-requiem" class="foto-ajustada"></div>
+          <p>Resident Evil Requiem (Switch 2 Edition)</p>
+          <span class="desconto">-30%</span>
+          <p class="precoAntigo">R$ 339,90</p>
+          <p class="precoPromocional">R$ 237,93</p>
+          <a href="produto.html?id=12">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/mario-party-jamboree.png" alt="mario-party-jamboree"></div>
+          <p>Super Mario Party Jamboree</p>
+          <p>R$ 324,57</p><a href="produto.html?id=13">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/forza-horizon-5.png" alt="forza-horizon-5" class="foto-ajustada"></div>
+          <p>Forza Horizon 5</p>
+          <span class="desconto">-50%</span>
+          <p class="precoAntigo">R$ 249,00</p>
+          <p class="precoPromocional">R$ 124,50</p>
+          <a href="produto.html?id=14">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/mortal-kombat-11.png" alt="mortal-kombat-11" class="foto-ajustada"></div>
+          <p>Mortal Kombat 11</p>
+          <p>R$ 279,00</p><a href="produto.html?id=15">Ver Produto</a>
+        </div>
+        <div class="card">
+          <div class="capa"><img src="assets/minecraft.png" alt="minecraft" class="foto-ajustada"></div>
+          <p>minecraft</p>
+          <p>R$ 255,93</p><a href="produto.html?id=16">Ver Produto</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <!-- RODAPÉ: igual em todas as páginas -->
+  <footer>
+    <img src="assets/logo.png" alt="MaxTech" class="logo-rodape">
+    <div class="politicas">
+      <b>Políticas</b>
+      <p><a href="privacidade.html">Política de Privacidade</a></p>
+      <p><a href="termos.html">Termos de Uso</a></p>
+      <p><a href="trocas-devolucoes.html">Trocas e Devoluções</a></p>
+      <p><a href="entrega-frete.html">Entrega e frete</a></p>
+      <p><a href="sobre.html">Sobre nós</a></p>
+    </div>
+    <div class="redes">
+      <h3>Nos Siga!</h3>
+      <p><a href="https://www.instagram.com/gustavo_ry_af/">Instagram</a> | <a href="https://github.com/GustavoRyouji">GitHub</a></p>
+      <h3>Fale Conosco:</h3>
+      <p><a href="mailto:gustavinhoryouji.jp@gmail.com">E-mail</a> | <a href="https://wa.me/5511914253275">WhatsApp</a></p>
+    </div>
+  </footer>
+  
+</body>
+
+</html>
